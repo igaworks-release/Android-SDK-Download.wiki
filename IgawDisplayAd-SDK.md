@@ -1,5 +1,5 @@
 ### 1.3.2a
-* Mezzo SDK Client미디에이션 추가  new 
+* Mezzo SDK Client미디에이션 추가
 * Ending/Popup Ad webview 추가
 * Webview destroying 비주기 이슈 수정
 * AsyncTask - > Thread
