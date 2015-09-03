@@ -1,3 +1,6 @@
+## 2.0.0a
+* 기존 암호화된 IMEI를 수집하는 기능 제거
+
 ### 1.3.2a
 * Mezzo SDK Client미디에이션 추가
 * Ending/Popup Ad webview 추가
